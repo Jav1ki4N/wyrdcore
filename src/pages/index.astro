@@ -1,0 +1,89 @@
+---
+const title = 'wyrdcore.cc';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="wyrdcore — field notes from an unfinished signal." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b0b0c;
+        --fg: #e6e4df;
+        --muted: #7a7872;
+        --rule: rgba(230, 228, 223, 0.14);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      main {
+        min-height: 100%;
+        display: grid;
+        place-items: center;
+        padding: 2rem;
+      }
+
+      .card {
+        width: 100%;
+        max-width: 34rem;
+        border-left: 1px solid var(--rule);
+        padding-left: 1.5rem;
+      }
+
+      h1 {
+        margin: 0 0 0.75rem;
+        font-family: Georgia, "Times New Roman", serif;
+        font-weight: 400;
+        font-size: clamp(2.2rem, 6vw, 3.2rem);
+        letter-spacing: -0.02em;
+        line-height: 1.05;
+      }
+
+      .dot {
+        color: var(--muted);
+      }
+
+      p {
+        margin: 0;
+        font-size: 0.9rem;
+        line-height: 1.7;
+        color: var(--muted);
+      }
+
+      .meta {
+        margin-top: 1.75rem;
+        font-size: 0.75rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+        opacity: 0.75;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <h1>wyrdcore<span class="dot">.cc</span></h1>
+        <p>signal initialized. more soon.</p>
+        <div class="meta">dreeing the wyrd · est. 2026</div>
+      </div>
+    </main>
+  </body>
+</html>
